@@ -1,0 +1,2 @@
+# amanz.github.io
+mysubdomain
